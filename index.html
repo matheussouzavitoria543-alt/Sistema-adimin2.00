@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Sistema de Missões - Admins</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Sistema de Missões</h1>
+
+<div id="loginForm">
+<h2>Login Administrador</h2>
+<input type="text" id="adminUser" placeholder="Usuário"><br><br>
+<input type="password" id="adminPass" placeholder="Senha"><br><br>
+<button onclick="login()">Entrar</button>
+<p id="loginMsg"></p>
+</div>
+
+<div class="container" id="barsContainer"></div>
+
+<div id="adminPanel">
+<h2>Área do Administrador</h2>
+<input type="text" id="newBarName" placeholder="Nome da nova barra">
+<button onclick="createBar()">Criar Barra</button>
+<hr>
+<h3>Enviar Prova para Barra</h3>
+<select id="selectBar"></select><br><br>
+<input type="file" id="proofFile"><br><br>
+<button onclick="sendProof()">Enviar Prova</button>
+<hr>
+<h3>Anunciar Mensagem Global</h3>
+<input type="text" id="globalMsg" placeholder="Mensagem">
+<button onclick="announceMessage()">Anunciar</button>
+<p id="announceDisplay"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
